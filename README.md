@@ -1,8 +1,21 @@
 # When the Mountain Calls v2 — The ASCII Roguelike
 
+[![Make.fun](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![Rank](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/Namskuy/when-the-mountain-calls-v2/rank.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![Reward](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/Namskuy/when-the-mountain-calls-v2/reward.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+
 Bismillah. An ASCII roguelike in nine regions. One `@`. One quest. Every
 turn is a choice: **STRIKE, SHOVE, or GUARD** — and the mountain answers in
 kind. Finish the quest. Come home alive.
+
+Tier-check v2 entry for Make.fun competition
+`u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890` ($8
+winner-take-all, deadline 20:00 WIB 16 Des 2026). Improves on v1
+(submission 01a26124, R1 rank 6180/7490, score 379382): every ordinary
+encounter now prints a three-way fork with costs — STRIKE / SHOVE / GUARD —
+plus each telegraphed intent's consequence line and a combat log.
+Playtests: wins 3/5 seeds across all three quest types (RELIC/BEAST/CURSE),
+honest deaths 2/5, 0 connectivity failures over seeds 1–100.
 
 ## Play
 
